@@ -20,7 +20,7 @@ Our mission is to:
 
 **Oak Tree**
 
-**Scientific Name**: Quercus robur
+**Scientific Name**: *Quercus robur*
 
 Known for its strength and longevity, the oak is a symbol of enduracne.
 
@@ -30,7 +30,7 @@ Known for its strength and longevity, the oak is a symbol of enduracne.
 
 **Pine Tree**
 
-**Scientific Name**: Pinus
+**Scientific Name**: *Pinus*
 
 Evergreen and aromatic, pine trees thrive in colder regions.
 
